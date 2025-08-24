@@ -1,0 +1,16 @@
+{
+  "home": "HOME",
+  "heroDescription": "Welcome to my world full of light, harmony, and spiritual growth.",
+  "sections": [
+    {
+      "title": "Who I Am",
+      "content": "I'm passionate about esotericism, spirituality, and energy work. I help people find inner harmony.",
+      "link": "#who-i-am"
+    },
+    {
+      "title": "My Mission",
+      "content": "My goal is to share knowledge and experience, so everyone can feel peace and joy.",
+      "link": "#my-mission"
+    }
+  ]
+}
